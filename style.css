@@ -10,7 +10,11 @@
 }
 
 body {
+    min-height: 100vh;
     font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .header {
@@ -33,6 +37,20 @@ body {
     flex-direction: row;
     font-size: 18px;
     gap: 24px;
+}
+
+.footer {
+    background-color: #1F2937;
+    display: flex;
+    padding: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-text {
+    color: #E5E7EB;
+    font-size: 18px;
 }
 
 a {
