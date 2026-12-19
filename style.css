@@ -39,6 +39,55 @@ body {
     gap: 24px;
 }
 
+.action {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-container {
+    background-color: #3882F6;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 1000px;
+    height: 125px;
+    padding: 36px 128px;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+
+.action-content {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.action-heading {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.action-text {
+    font-size: 16px;
+}
+
+.action-button button {
+    background-color: #3882F6;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 8px 38px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.action-button button:hover {
+    background-color: #3579e7;
+}
+
 .footer {
     background-color: #1F2937;
     display: flex;
